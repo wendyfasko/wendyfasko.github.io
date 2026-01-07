@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WENDY FASKO — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0d12;
+  --ink:#e9ecf1;
+  --muted:#9aa4b2;
+  --accent:#7ef0c1;
+  --accent2:#8aa2ff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:radial-gradient(1200px 600px at 20% -10%, #14192a, transparent),var(--bg);
+  color:var(--ink);
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto;
+}
+section{padding:96px 8vw}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center}
+.hero h1{font-size:clamp(46px,7.5vw,96px);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-family:"Cormorant Garamond",serif}
+.hero p{max-width:780px;margin:24px auto;color:var(--muted);font-size:18px}
+.badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.badge{border:1px solid #242a40;border-radius:999px;padding:8px 14px;font-size:14px;color:#cdd3df}
+.grid{display:grid;gap:32px}
+@media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.card{
+  border:1px solid #1f2438;
+  border-radius:20px;
+  padding:32px;
+  background:linear-gradient(180deg,#0f1320,#0b0d12);
+  box-shadow:0 10px 40px rgba(0,0,0,.35)
+}
+.card h3{font-size:28px;margin:0 0 8px 0}
+.card p{color:var(--muted);line-height:1.6}
+.tag{color:var(--accent);font-weight:600;font-size:14px}
+.split{display:grid;gap:24px}
+@media(min-width:900px){.split{grid-template-columns:1.2fr .8fr}}
+.quote{font-family:"Playfair Display";font-size:22px;font-style:italic;color:#e6e9f2}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:24px}
+.metric{border:1px solid #1f2438;border-radius:14px;padding:16px;text-align:center}
+.metric strong{font-size:28px;color:var(--accent2)}
+.list{display:grid;gap:18px}
+.list article{border-left:3px solid var(--accent);padding-left:16px}
+footer{padding:64px 8vw;color:var(--muted);border-top:1px solid #1f2438}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div>
+    <h1>WENDY FASKO</h1>
+    <p><strong>Journalist · Editor · B2B Project Manager</strong> · Systems & Concept Architect<br/>Climate Tech · AI · Accessibility · Urban Futures<br/><em>I design narratives and strategies for systems that must work in the real world.</em></p>
+    <div class="badges">
+      <span class="badge">Fluent in 5+ Languages</span>
+      <span class="badge">Clean Technologies</span>
+      <span class="badge">Accessibility & Neurodivergence</span>
+      <span class="badge">AI Ethics</span>
+      <span class="badge">Urban Systems</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">FLAGSHIP PROJECT</span>
+      <h3>MoXy — Urban Moss Bioreactor</h3>
+      <p>A closed-loop moss and microalgae bioreactor integrated into data centers to capture CO₂, purify urban air, and reuse waste heat. Designed for dense cities and ESG-driven infrastructure.</p>
+      <div class="metrics">
+        <div class="metric"><strong>1,000kg</strong><br/>CO₂ / 100m² / year</div>
+        <div class="metric"><strong>80%</strong><br/>Waste heat reused</div>
+        <div class="metric"><strong>20%</strong><br/>Cooling cost cut</div>
+      </div>
+    </div>
+    <div class="card">
+      <span class="tag">FLAGSHIP PROJECT</span>
+      <h3>OrbitalKora</h3>
+      <p>An AI-powered, radically inclusive accessibility and neuro-wellness platform. Free-first. No ads. No data selling. Designed so the world adapts to humans — not the opposite.</p>
+      <div class="quote">“Inclusion is not a feature. It is infrastructure.”</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div class="card">
+      <span class="tag">SELECTED QUOTES</span>
+      <h3>Writing Excerpts</h3>
+      <p class="quote">“A woman’s exposure is not her shame; the shame lies in a system that crowns perpetrators and crucifies victims.”</p>
+      <p class="quote">“Tourism has become an extractive industry, draining cities of their memories before their resources.”</p>
+      <p class="quote">“The dark web is not a marketplace — it is a geopolitical terrain.”</p>
+    </div>
+    <div class="card">
+      <span class="tag">SELECTED WRITING</span>
+      <h3>Investigations & Essays</h3>
+      <div class="list">
+        <article>
+          <strong>From Noriega to Maduro: U.S. Power Reasserted in Latin America</strong>
+          <p>Geopolitical analysis on intervention, legality, and imperial optics.</p>
+        </article>
+        <article>
+          <strong>Italy’s Digital Inferno: Women as Prey, Men as Gods</strong>
+          <p>Revenge porn, digital misogyny, and institutional collapse.</p>
+        </article>
+        <article>
+          <strong>Ghost Towns of Tourism</strong>
+          <p>Over-visitation and the slow death of Southern European cities.</p>
+        </article>
+        <article>
+          <strong>Reading in the Age of Retreat</strong>
+          <p>Literature, AI, and the collapse of intellectual risk.</p>
+        </article>
+        <article>
+          <strong>From Dark Web to Deep State</strong>
+          <p>Cybercrime networks and political destabilization in Europe.</p>
+        </article>
+      </div>
+    </div>
+    <div class="card">
+      <span class="tag">PROFILE</span>
+      <h3>Professional Snapshot</h3>
+      <p>I work at the intersection of journalism, technology, and sustainability, translating complex systems into narratives and products that can be built, funded, and deployed.</p>
+      <p><strong>Languages:</strong><br/>
+      Italian, Albanian (native) · English (C2) · French (C1) · Spanish (C1)<br/>
+      Russian, Greek, German (intermediate) · Japanese (basic)</p>
+      <p><strong>Tools:</strong> Adobe Suite, HTML, Python (basic), CRM, multimedia production</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">EDUCATION</span>
+      <h3>Academic Background</h3>
+      <p><strong>Specialization in Clean Technologies</strong><br/>Politecnico di Torino · EIT (2024–2025)</p>
+      <p><strong>MA Journalism & Creative Writing</strong><br/>Scuola Holden, Turin (2022–2024)</p>
+      <p><strong>MA Digital Humanities</strong><br/>University of Bologna (2020–2022)</p>
+      <p><strong>BA Modern Literature</strong><br/>University of Bologna (2017–2020)</p>
+    </div>
+    <div class="card">
+      <span class="tag">EXPERIENCE</span>
+      <h3>Selected Roles</h3>
+      <p><strong>Co‑Founder & B2B PM</strong> — MoXy (2024–Present)<br/>Clean‑tech startup, ESG strategy, €2M investment proposal.</p>
+      <p><strong>Literary Critic & Editor</strong> — Feltrinelli, Orizzonti Magazine</p>
+      <p><strong>Social Media Manager</strong> — Tourism Industry (2014–Present)</p>
+      <p><strong>Game Writer</strong> — ADVENTUM (Indie Game)</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">CURRENT FOCUS</span>
+      <h3>What I’m Working On Now</h3>
+      <p><strong>MoXy:</strong> Pilot development and international positioning (Dubai showcase).</p>
+      <p><strong>OrbitalKora:</strong> Accessibility‑first product architecture and ethical AI framework.</p>
+      <p><strong>Writing:</strong> Investigations on technology, power, gender, and urban systems.</p>
+      <p style="margin-top:16px"><a href="#" style="color:var(--accent)">Download CV (PDF)</a></p>
+    </div>
+    <div class="card">
+      <span class="tag">AVAILABILITY</span>
+      <h3>Collaboration & Hiring</h3>
+      <p>I am available for roles and collaborations in journalism, editorial strategy, climate tech communication, B2B project management, and human‑centered technology initiatives.</p>
+      <p><strong>Email:</strong> <a href="mailto:wendy.fasko@gmail.com" style="color:var(--accent)">wendy.fasko@gmail.com</a></p>
+      <p><strong>Location:</strong> Rimini, Italy · Open to international and remote work</p>
+    </div>
+    <div class="card">
+      <span class="tag">PROFESSIONAL VALUES</span>
+      <h3>How I Work</h3>
+      <p>Clarity over noise. Ethics over shortcuts. Systems over silos. I value rigor, collaboration, and long‑term impact.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Wendy Fasko — Portfolio Website. Designed as living infrastructure.</p>
+</footer>
+
+</body>
+</html>
