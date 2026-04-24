@@ -1,0 +1,17 @@
+{
+  "name": "orbitalkora-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace @orbitalkora/web run dev",
+    "dev:mobile": "npm --workspace @orbitalkora/mobile run start",
+    "dev:api": "npm --workspace @orbitalkora/backend-node run dev",
+    "dev:ai": "python apps/backend-python/app/main.py",
+    "build:web": "npm --workspace @orbitalkora/web run build",
+    "build:api": "npm --workspace @orbitalkora/backend-node run build",
+    "lint": "npm --workspace @orbitalkora/web run lint"
+  }
+}
