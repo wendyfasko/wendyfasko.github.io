@@ -1,0 +1,43 @@
+version: '3.9'
+services:
+  web:
+    image: node:20
+    working_dir: /app
+    volumes:
+      - ../:/app
+    command: sh -c "npm install && npm run dev:web"
+    ports:
+      - '3000:3000'
+    env_file:
+      - ../.env.example
+
+  node-api:
+    image: node:20
+    working_dir: /app
+    volumes:
+      - ../:/app
+    command: sh -c "npm install && npm run dev:api"
+    ports:
+      - '4000:4000'
+    env_file:
+      - ../.env.example
+
+  python-ai:
+    image: python:3.11
+    working_dir: /app
+    volumes:
+      - ../:/app
+    command: sh -c "pip install -r apps/backend-python/requirements.txt && python apps/backend-python/app/main.py"
+    ports:
+      - '8000:8000'
+    env_file:
+      - ../.env.example
+
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: orbitalkora
+      POSTGRES_USER: orbitalkora
+      POSTGRES_PASSWORD: orbitalkora
+    ports:
+      - '5432:5432'
